@@ -2,79 +2,152 @@
   "hours": [
     {
       "airTemperature": {
-        "ecmwf": 9.12,
-        "ecmwf:aifs": 9.33,
-        "noaa": 7.55,
-        "sg": 9.12
+        "ecmwf": 7.85,
+        "ecmwf:aifs": 8.7,
+        "noaa": 7.24,
+        "sg": 7.85
       },
       "currentDirection": {
-        "ecmwf": 252.12,
-        "metno": 249.8,
-        "meto": 316.47,
-        "sg": 249.8
+        "ecmwf": 253.32,
+        "metno": 51.07,
+        "meto": 69.93,
+        "noaa": 9.62,
+        "sg": 51.07
       },
       "currentSpeed": {
-        "ecmwf": 0.27,
-        "metno": 0.27,
-        "meto": 0.03,
-        "sg": 0.27
+        "ecmwf": 0.19,
+        "metno": 0.19,
+        "meto": 0.1,
+        "noaa": 0.09,
+        "sg": 0.19
       },
       "gust": {
-        "ecmwf": 11.8,
-        "noaa": 2.88,
-        "sg": 11.8
+        "ecmwf": 12.98,
+        "noaa": 11.43,
+        "sg": 12.98
       },
-      "time": "2026-12-20T05:00:00+00:00",
+      "time": "2026-12-20T12:00:00+00:00",
       "visibility": {
-        "noaa": 23.47,
-        "sg": 23.47
+        "noaa": 24.14,
+        "sg": 24.14
       },
       "waterTemperature": {
         "metno": 11.7,
-        "meto": 10.8,
+        "meto": 10.81,
+        "noaa": 11.73,
         "sg": 11.7
       },
       "waveDirection": {
-        "ecmwf": 205.17,
-        "meteo": 231.68,
-        "metno": 181.74,
-        "noaa": 242.51,
-        "sg": 181.74
+        "ecmwf": 278.0,
+        "meteo": 279.38,
+        "metno": 214.08,
+        "noaa": 245.51,
+        "sg": 214.08
       },
       "waveHeight": {
-        "dwd": 1.66,
-        "ecmwf": 1.69,
-        "meteo": 2.23,
-        "metno": 1.41,
-        "noaa": 1.75,
-        "sg": 1.41
+        "dwd": 1.34,
+        "ecmwf": 1.19,
+        "meteo": 1.84,
+        "metno": 0.66,
+        "noaa": 1.6,
+        "sg": 0.66
       },
       "wavePeriod": {
-        "ecmwf": 4.77,
-        "meteo": 6.58,
-        "noaa": 12.94,
-        "sg": 4.77
+        "ecmwf": 3.61,
+        "meteo": 5.15,
+        "noaa": 16.94,
+        "sg": 3.61
       },
       "windDirection": {
-        "dwd": 29.7,
-        "ecmwf": 62.98,
-        "ecmwf:aifs": 309.56,
-        "noaa": 88.42,
-        "sg": 62.98
+        "dwd": 330.14,
+        "ecmwf": 329.83,
+        "ecmwf:aifs": 336.41,
+        "noaa": 334.62,
+        "sg": 329.83
       },
       "windSpeed": {
-        "dwd": 3.39,
-        "ecmwf": 7.85,
-        "ecmwf:aifs": 3.59,
-        "noaa": 2.03,
-        "sg": 7.85
+        "dwd": 8.42,
+        "ecmwf": 9.0,
+        "ecmwf:aifs": 7.54,
+        "noaa": 6.72,
+        "sg": 9.0
+      }
+    },
+    {
+      "airTemperature": {
+        "ecmwf": 7.94,
+        "ecmwf:aifs": 8.71,
+        "noaa": 7.15,
+        "sg": 7.94
+      },
+      "currentDirection": {
+        "ecmwf": 255.75,
+        "metno": 8.09,
+        "meto": 71.49,
+        "sg": 8.09
+      },
+      "currentSpeed": {
+        "ecmwf": 0.19,
+        "metno": 0.07,
+        "meto": 0.09,
+        "sg": 0.07
+      },
+      "gust": {
+        "ecmwf": 11.97,
+        "noaa": 11.53,
+        "sg": 11.97
+      },
+      "time": "2026-12-20T13:00:00+00:00",
+      "visibility": {
+        "noaa": 20.0,
+        "sg": 20.0
+      },
+      "waterTemperature": {
+        "metno": 11.61,
+        "meto": 10.82,
+        "sg": 11.61
+      },
+      "waveDirection": {
+        "ecmwf": 277.0,
+        "meteo": 281.45,
+        "metno": 224.23,
+        "noaa": 246.72,
+        "sg": 224.23
+      },
+      "waveHeight": {
+        "dwd": 1.27,
+        "ecmwf": 1.15,
+        "meteo": 1.83,
+        "metno": 0.63,
+        "noaa": 1.59,
+        "sg": 0.63
+      },
+      "wavePeriod": {
+        "ecmwf": 3.56,
+        "meteo": 5.07,
+        "noaa": 15.75,
+        "sg": 3.56
+      },
+      "windDirection": {
+        "dwd": 327.93,
+        "ecmwf": 327.27,
+        "ecmwf:aifs": 334.84,
+        "noaa": 331.38,
+        "sg": 327.27
+      },
+      "windSpeed": {
+        "dwd": 8.14,
+        "ecmwf": 9.01,
+        "ecmwf:aifs": 7.62,
+        "noaa": 6.65,
+        "sg": 9.01
       }
     }
   ],
   "meta": {
     "cost": 1,
     "dailyQuota": 10,
-    "end": "2026-12-20 05:00",
+    "end": "2026-12-20 13:00",
     "lat": 50.8141883,
     "lng": -0.1416837,
     "params": [
@@ -90,7 +163,7 @@
       "currentSpeed",
       "airTemperature"
     ],
-    "requestCount": 1,
-    "start": "2026-12-20 05:00"
+    "requestCount": 2,
+    "start": "2026-12-20 12:00"
   }
 }
